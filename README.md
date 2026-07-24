@@ -13,22 +13,13 @@ This tutorial outlines the process of diagnosing network issues by testing inter
 - Windows 11
 
 
-<h2>Users Created</h2>
+<h2>Ping Command</h2>
 
 <p>
-<img width="1724" height="862" alt="image" src="https://github.com/user-attachments/assets/e5f6f8d6-6980-4159-8399-5e6db404a780" />
-
-</p>
-<p>
-Created a new user named Chris Walker.
-</p>
-<br />
-
-<p>
-<img width="1718" height="847" alt="image" src="https://github.com/user-attachments/assets/52c6eb54-5718-4855-ae1b-6eda7e2581f3" />
+<img width="774" height="764" alt="image" src="https://github.com/user-attachments/assets/c239f3bb-b3e0-4344-abf5-7d3b4d53492b" />
 
 </p>
 <p>
-Created a new user named Jordan Lee.
+Tested for computer connectivity and network connectivity of Microsoft.
 </p>
 <br />
